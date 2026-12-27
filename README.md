@@ -85,7 +85,7 @@ Responsável pela organização, administração e preservação
 dos princípios fundamentais do Collegium.
 
 - Nícolas Dellazzeri — Diretor
-- Antônio — Administrador
+- Maurício — Administrador
 
 ### Conselho editorial
 
