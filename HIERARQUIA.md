@@ -8,7 +8,7 @@
 
 ## Administração
 
-Não designado.
+- M. I. JR
 
 ## Direção
 
