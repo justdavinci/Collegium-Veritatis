@@ -4,6 +4,12 @@ Este documento registra as principais alterações, iniciativas e projetos do Co
 
 ## 28 de dezembro de 2026
 
+### Minuta do Estatuto e Manual de Procedimentos Institucionais
+
+Foram disponibilizadas, para apreciação e aprovação institucional, a [minuta do Estatuto](ESTATUTO.md) e a [minuta complementar do Manual de Procedimentos Institucionais](PROCEDIMENTOS.md). Os documentos organizam a estrutura monárquica, os órgãos administrativos e editoriais, as garantias invioláveis, a sucessão, a Regência Provisória e por Impedimento, os procedimentos de destituição e impedimento permanente, a fiscalização estatutária e a continuidade do patrimônio digital.
+
+**Situação:** minutas disponibilizadas; entrada em vigor e designações iniciais pendentes de formalização institucional.
+
 ### Instituição do Acervo de Personalidades
 
 Foi incorporada ao website oficial do Collegium Veritatis uma seção dedicada ao estudo das personalidades que contribuíram para a tradição intelectual, filosófica, literária e espiritual.

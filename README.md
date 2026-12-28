@@ -55,11 +55,19 @@ Nele serão reunidos:
 - Exercícios e materiais didáticos;
 - Registros de projetos e atividades coletivas.
 
+## Documentos institucionais
+
+- [Estatuto — minuta para aprovação](ESTATUTO.md)
+- [Manual de Procedimentos Institucionais — minuta complementar](PROCEDIMENTOS.md)
+- [Registro de Atualizações Institucionais](ATUALIZACOES.md)
+
+As minutas não alteram a organização vigente antes da aprovação e formalização previstas no Estatuto.
+
 ## Princípios
 
 1. Primazia da verdade sobre a opinião pessoal.
 2. Honestidade intelectual.
-3. Rigor no pensamento e precisão na expressão.
+3. Aperfeiçoamento intelectual segundo as possibilidades de cada membro.
 4. Humildade diante da própria ignorância.
 5. Respeito e amizade entre os membros.
 6. Compromisso com a formação individual e coletiva.
@@ -72,6 +80,8 @@ produção autoral, tradução, revisão, pesquisa ou
 organização dos materiais.
 
 ## Organização do Collegium
+
+O quadro abaixo registra a organização anterior à aprovação do novo Estatuto.
 
 ### Fundadores
 
