@@ -16,5 +16,5 @@ Não designado.
 
 ## Conselho Editorial
 
-Não designado.
+- Davi H.C.
 

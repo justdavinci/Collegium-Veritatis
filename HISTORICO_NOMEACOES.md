@@ -7,3 +7,4 @@ Registro dos atos de nomeação e exoneração efetuados pelo Monarca, em ordem 
 | Data e hora | Ato | Cargo | Titular | Monarca |
 |---|---|---|---|---|
 | 28/12/2026 16:14 -03:00 | Nomeação | Direção | Nícolas Dellazzeri | Luan I |
+| 28/12/2026 16:30 -03:00 | Nomeação | Conselho Editorial | Davi H.C. | Luan I |
