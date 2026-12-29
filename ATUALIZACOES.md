@@ -4,6 +4,24 @@ Este documento registra as principais alterações, iniciativas e projetos do Co
 
 ## 29 de dezembro de 2026
 
+### Atualização das informações institucionais
+
+O website do **Collegium Veritatis** recebeu uma atualização de seu conteúdo institucional, compreendendo:
+
+- Adequação dos princípios fundamentais e das áreas de estudo;
+- Apresentação das diferentes disposições de participação dos membros;
+- Sincronização automática da hierarquia institucional e do histórico de nomeações e exonerações com o repositório oficial;
+- Apresentação resumida da minuta do Estatuto, com acesso aos documentos integrais;
+- Aperfeiçoamento visual do emblema institucional.
+
+Foi acrescentada, ainda, uma seção dedicada à história do Collegium Veritatis, desde sua fundação, em 9 de julho de 2025, até sua recente formalização institucional, mediante um relato pessoal de seu fundador.
+
+Que o crescimento da nossa comunidade jamais nos faça esquecer a amizade que lhe deu origem.
+
+Com todo amor do mundo, Luan I.
+
+*Veritatis amore.*
+
 ### Atualização do website institucional
 
 O website do **Collegium Veritatis** recebeu uma reformulação visual, conferindo-lhe uma identidade mais sóbria, acadêmica e condizente com a tradição intelectual da instituição.
