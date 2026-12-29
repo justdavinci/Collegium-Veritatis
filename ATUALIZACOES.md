@@ -4,6 +4,25 @@ Este documento registra as principais alterações, iniciativas e projetos do Co
 
 ## 28 de dezembro de 2026
 
+### Inauguração do Praeco e instituição do grupo Certamen
+
+O Collegium Veritatis inaugura o **Praeco**, seu bot institucional no WhatsApp, destinado a auxiliar a administração da comunidade, a comunicação de atividades e a formação intelectual dos membros.
+
+**Funcionalidades do Praeco:**
+- Comunicação automática das atualizações do repositório oficial, avisos institucionais e atividades do calendário.
+- Consulta à hierarquia, registro de advertências e formalização das nomeações e remoções de cargos, conforme as permissões institucionais.
+- Consulta às Sagradas Escrituras por meio do comando `!$verbum` e guia dos livros bíblicos com `!$scriptura`.
+
+Institui-se também o **Certamen**, grupo dedicado exclusivamente aos desafios intelectuais e às competições de conhecimento. Os membros poderão participar de exercícios de gramática, lógica, filosofia e outras disciplinas, além de um acervo inicial de 280 questões de curiosidades distribuídas por dez áreas do conhecimento.
+
+As curiosidades de múltipla escolha contabilizam acertos, aproveitamento e tempo de resposta, com bônus para os três primeiros acertos. O Certamen dispõe de perfis individuais, classificações históricas, semanais, mensais e por área, bem como distinções honoríficas conquistadas pelo desempenho. Desafios automáticos poderão ocorrer nos horários programados.
+
+Os comandos `!$actiones`, `!$persona`, `!$classificatio` e `!$honores` permitem consultar os recursos disponíveis e acompanhar o desempenho.
+
+Que a competição seja ocasião de aprendizado mútuo, de amizade e de cultivo da verdade.
+
+**Registro técnico:** [repositório do Praeco](https://github.com/justdavinci/praeco-bot).
+
 ### Minuta do Estatuto e Manual de Procedimentos Institucionais
 
 Foram disponibilizadas, para apreciação e aprovação institucional, a [minuta do Estatuto](ESTATUTO.md) e a [minuta complementar do Manual de Procedimentos Institucionais](PROCEDIMENTOS.md). Os documentos organizam a estrutura monárquica, os órgãos administrativos e editoriais, as garantias invioláveis, a sucessão, a Regência Provisória e por Impedimento, os procedimentos de destituição e impedimento permanente, a fiscalização estatutária e a continuidade do patrimônio digital.
