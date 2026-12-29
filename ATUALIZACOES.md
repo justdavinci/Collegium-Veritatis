@@ -4,6 +4,25 @@ Este documento registra as principais alterações, iniciativas e projetos do Co
 
 ## 29 de dezembro de 2026
 
+### Incorporação de São Tomás de Aquino ao Acervo de Personalidades
+
+Foi incorporado ao acervo de Personalidades do **Collegium Veritatis** o perfil de **São Tomás de Aquino**, sacerdote dominicano, filósofo, teólogo e Doutor da Igreja.
+
+O estudo, de aproximadamente 2.700 palavras, contempla:
+
+- Biografia e contexto histórico;
+- Dez tópicos dedicados ao seu pensamento filosófico, teológico e espiritual;
+- Apresentação de onze obras ou conjuntos de obras fundamentais;
+- Legado intelectual e eclesiástico;
+- Um itinerário de leitura para os membros que desejam iniciar-se no tomismo;
+- Trinta e uma referências bibliográficas, incluindo textos latinos do próprio Aquinate, fontes acadêmicas e documentos da Igreja.
+
+Que o exemplo do Doutor Angélico nos ensine a cultivar a inteligência sem negligenciar a humildade, a caridade e o amor pela verdade.
+
+Com todo amor do mundo, Luan I.
+
+*Veritatis amore.*
+
 ### Atualização das informações institucionais
 
 O website do **Collegium Veritatis** recebeu uma atualização de seu conteúdo institucional, compreendendo:
