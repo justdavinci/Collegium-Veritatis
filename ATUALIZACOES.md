@@ -2,6 +2,28 @@
 
 Este documento registra as principais alterações, iniciativas e projetos do Collegium Veritatis, em ordem cronológica decrescente.
 
+## 29 de dezembro de 2026
+
+### Atualização do website institucional
+
+O website do **Collegium Veritatis** recebeu uma reformulação visual, conferindo-lhe uma identidade mais sóbria, acadêmica e condizente com a tradição intelectual da instituição.
+
+A seção de Personalidades foi reestruturada, proporcionando uma navegação por retratos, categorias do conhecimento e mecanismos de pesquisa.
+
+Foi também incorporado ao acervo o perfil de **Santo Inácio de Loyola**, fundador da Companhia de Jesus, contemplando:
+
+- Biografia e contexto histórico;
+- Pensamento e doutrina espiritual;
+- Obras fundamentais;
+- Legado espiritual e educacional;
+- Quatorze referências bibliográficas.
+
+Prosseguiremos gradualmente com a ampliação do acervo, visando constituir uma fonte de consulta e formação intelectual acessível a todos os membros.
+
+Com todo amor do mundo, Luan I.
+
+*Veritatis amore.*
+
 ## 28 de dezembro de 2026
 
 ### Inauguração do Praeco e instituição do grupo Certamen
