@@ -118,6 +118,26 @@ Em comunidades pequenas, nenhum mecanismo garante anonimato absoluto contra infe
 
 **Condição:** o termo comprova a aceitação; o registro formaliza a nomeação. Não se presume exercício do cargo antes de sua data de eficácia.
 
+#### 3.1.1. Operação pelo Praeco e vigência dos cargos a termo
+
+Os cargos de Conselheiro Editorial e de Organizador têm vigência de três meses civis, contados da data de eficácia do ato de nomeação ou da formalização da vigência de titular já nomeado. A data de término corresponde ao mesmo dia do terceiro mês subsequente ou, inexistindo esse dia, ao último dia do mês. A aplicação desse prazo aos dois cargos não altera a duração dos demais cargos institucionais.
+
+| Finalidade | Comando reservado ao Monarca |
+|---|---|
+| Nomear Conselheiro Editorial | `!$nomina @membro editor` |
+| Nomear Organizador | `!$nomina @membro organizador` |
+| Formalizar vigência de titular já nomeado | `!$formaliza @membro editor [DD/MM/AAAA]` ou `!$formaliza @membro organizador [DD/MM/AAAA]` |
+| Renovar vigência após seu término | `!$renova @membro editor` ou `!$renova @membro organizador` |
+| Registrar exoneração ou encerramento do cargo | `!$amove @membro editor` ou `!$amove @membro organizador` |
+
+Substitua `@membro` pela menção à pessoa e escolha o comando correspondente ao cargo. A data entre colchetes é opcional no comando de formalização: se omitida, será usada a data institucional corrente; se informada, deve corresponder à formalização documentada, não podendo preceder a nomeação registrada nem ser futura.
+
+Para os titulares já nomeados que formalizarem a vigência em 30 de dezembro de 2026, após recebimento de seus termos assinados, registre a vigência de **30/12/2026 a 30/03/2027**. A nomeação original permanece no histórico e a formalização constitui registro distinto. Não atribua automaticamente vigência a titulares que ainda não tenham aceitado as novas condições.
+
+A renovação exige avaliação administrativa favorável e assinatura de novo Termo de Aceitação de Cargo. O comando é utilizado após o término da vigência anterior e registra um novo período de três meses. Não há renovação automática. O Praeco sinaliza a vigência encerrada; a administração deve providenciar o encerramento ou a renovação expressa, conforme o caso. O encerramento ou exoneração do cargo não acarreta, por ação automática do bot, sanção disciplinar ou perda de acesso à comunidade. As contribuições e respectivas autorias serão preservadas.
+
+O arquivo privado `GOVERNANCA.json` é a fonte dos registros; os arquivos públicos de hierarquia e histórico são sincronizados pelo Praeco. A operação destes comandos pressupõe a implantação da versão do bot que os suporta.
+
 ## 4. Designação e revogação sucessória
 
 **Fundamento:** arts. 35–40 e 68 do Estatuto.

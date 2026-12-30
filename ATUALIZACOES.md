@@ -4,6 +4,14 @@ Este documento registra as principais alterações, iniciativas e projetos do Co
 
 ## 30 de dezembro de 2026
 
+### Formalização das nomeações e integração do cargo de Organizador
+
+Foi incorporado ao Praeco o cargo de Organizador, com registro das nomeações, exonerações e renovações na governança institucional e na hierarquia pública.
+
+Os ocupantes dos cargos sujeitos à vigência de três meses, inclusive aqueles anteriormente nomeados, passarão pela formalização mediante termo de aceitação. Para os formalizados em 30 de dezembro de 2026, a primeira vigência se estenderá até 30 de março de 2027. As nomeações anteriores permanecerão registradas, e a continuidade do exercício dependerá da avaliação administrativa e da renovação expressa.
+
+Veritatis amore.
+
 ### Aprovação do Estatuto e atualização dos procedimentos de nomeação
 
 O Monarca Luan I aprovou a versão estatutária em 30 de dezembro de 2026, com publicação do texto aprovado no repositório oficial. A entrada em vigor permanece condicionada à formalização dos atos iniciais previstos nos arts. 94.º e 95.º, nos termos do [Registro de Aprovação e Implantação](APROVACAO_E_IMPLANTACAO.md).
