@@ -104,6 +104,20 @@ Em comunidades pequenas, nenhum mecanismo garante anonimato absoluto contra infe
 
 **Condição:** opinião pessoal ou mensagem informal não é decreto, e a falta de oposição dos membros não supre as formalidades constitutivas da decisão.
 
+### 3.1. Nomeação ordinária e renovação de cargos
+
+**Fundamento:** arts. 12, III e parágrafo único; 16, VI; 18 e 79 do Estatuto.
+
+1. O Monarca convida a pessoa para o cargo e apresenta suas atribuições, condições de exercício e eventual duração da vigência.
+2. A pessoa manifesta aceitação expressa, preferencialmente mediante assinatura do Termo de Aceitação de Cargo. A aceitação, por si só, não investe o designado no cargo.
+3. Após a aceitação, o Monarca formaliza o Ato de Nomeação mediante registro institucional, identificando o titular, o cargo, a autoria do ato, a data do registro e a data de eficácia. Para cargos de provimento ordinário, dispensa-se Decreto Régio individual; preservam-se os procedimentos especiais estatutários.
+4. Para os cargos suportados pelo Praeco, utilize o comando de nomeação autorizado do Monarca. A governança privada registra a decisão e o bot publica a hierarquia e o histórico no repositório oficial, em [HIERARQUIA.md](HIERARQUIA.md) e [HISTORICO_NOMEACOES.md](HISTORICO_NOMEACOES.md). Não edite diretamente esses arquivos gerados automaticamente. Enquanto houver cargos ou informações exigidas não suportados pelo sistema, complemente o registro de forma identificada no repositório oficial, sem alterar manualmente as projeções automáticas.
+5. Comunique a nomeação aos membros. Preserve o termo assinado e demais documentos pessoais em acesso restrito; o registro público deve conter apenas os elementos institucionais necessários.
+6. Quando houver vigência definida nas normas ou no termo aplicável, registre seu início e término a partir da data de eficácia da nomeação. Ao fim do período, realize a avaliação prevista. Se houver aprovação e nova aceitação expressa, registre a renovação, observadas as condições estabelecidas, sem renovação automática quando esta estiver vedada.
+7. O encerramento da vigência, a renúncia ou a destituição deve ser registrado oficialmente, distinguindo-se o encerramento do cargo de eventual medida disciplinar, que observará as normas próprias e o direito de defesa.
+
+**Condição:** o termo comprova a aceitação; o registro formaliza a nomeação. Não se presume exercício do cargo antes de sua data de eficácia.
+
 ## 4. Designação e revogação sucessória
 
 **Fundamento:** arts. 35–40 e 68 do Estatuto.
@@ -333,7 +347,9 @@ Data de eficácia:
 Registro de autoria e aceitação, quando necessária:
 ```
 
-Tipos de ato, conforme a hipótese: Decreto Régio; Ato de Designação Sucessória; Ato de Revogação Sucessória; Ato de Abdicação; Ato de Designação de Custódia; Ato de Reconhecimento de Impedimento Permanente; Ato de Destituição Monárquica; ata de confirmação de vacância, Regência ou investidura. Os últimos atos e atas são formalizados pelo órgão estatutariamente competente, não pelo Monarca quando ele próprio é objeto da decisão.
+Tipos de ato, conforme a hipótese: Decreto Régio; Ato de Designação Sucessória; Ato de Revogação Sucessória; Ato de Abdicação; Ato de Designação de Custódia; Ato de Nomeação; Ato de Reconhecimento de Impedimento Permanente; Ato de Destituição Monárquica; ata de confirmação de vacância, Regência ou investidura. Os últimos atos e atas são formalizados pelo órgão estatutariamente competente, não pelo Monarca quando ele próprio é objeto da decisão.
+
+O Ato de Nomeação ordinária poderá consistir no próprio registro institucional, desde que contenha os elementos exigidos pelos arts. 12 e 18 do Estatuto. O modelo numerado acima é recomendado para atos autônomos e não exige a emissão de um Decreto Régio para cada nomeação.
 
 ### 12.3. Modelo recomendado para ata de deliberação
 
