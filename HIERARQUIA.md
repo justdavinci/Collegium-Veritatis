@@ -16,7 +16,7 @@
 
 ## Conselho Editorial
 
-- Davi H.C. — vigência ainda não registrada
+- Davi H.C. — vigência até 30/03/2027
 - M V — vigência ainda não registrada
 
 ## Organizadores
