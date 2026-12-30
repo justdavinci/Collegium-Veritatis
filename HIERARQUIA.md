@@ -16,6 +16,10 @@
 
 ## Conselho Editorial
 
-- Davi H.C.
-- M V
+- Davi H.C. — vigência ainda não registrada
+- M V — vigência ainda não registrada
+
+## Organizadores
+
+Não designado.
 
