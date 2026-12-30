@@ -100,7 +100,7 @@ I — Zelar pela identidade, continuidade e finalidades da instituição;
 
 II — Exercer a autoridade decisória suprema;
 
-III — Nomear e destituir autoridades administrativas, editoriais e de custódia, ressalvadas as garantias dos procedimentos em curso;
+III — Nomear e destituir os ocupantes dos cargos institucionais, inclusive os de natureza administrativa, editorial, de organização de atividades coletivas e de custódia, ressalvadas as competências específicas previstas neste Estatuto e as garantias dos procedimentos em curso;
 
 IV — Instituir, reorganizar ou extinguir órgãos institucionais, ressalvados aqueles indispensáveis à observância das disposições invioláveis;
 
@@ -115,6 +115,8 @@ VIII — Promulgar Decretos Régios;
 IX — Designar seu sucessor;
 
 X — Garantir a continuidade administrativa, intelectual e digital da instituição durante e após seu governo.
+
+**Parágrafo único.** A nomeação para os cargos institucionais de provimento pelo Monarca dependerá da aceitação expressa do designado e será formalizada mediante registro institucional, com identificação do titular, do cargo, da data de eficácia e da autoria do ato, dispensada a promulgação de Decreto Régio individual, ressalvados os procedimentos especiais previstos neste Estatuto.
 
 **Art. 13.º** O Monarca poderá delegar competências aos órgãos institucionais, conservando a autoridade final sobre as matérias delegadas, observados os limites deste Estatuto.
 
@@ -136,7 +138,9 @@ III — Ato de Revogação Sucessória: declaração formal de revogação de um
 
 IV — Ato de Abdicação: declaração formal de renúncia à função monárquica;
 
-V — Ato de Designação de Custódia: declaração formal de nomeação ou substituição dos Custódios do Patrimônio Digital.
+V — Ato de Designação de Custódia: declaração formal de nomeação ou substituição dos Custódios do Patrimônio Digital;
+
+VI — Ato de Nomeação: registro formal pelo qual o Monarca provê cargo institucional, observado o parágrafo único do art. 12.º e ressalvados os atos específicos previstos neste Estatuto.
 
 **Art. 17.º** Os Decretos Régios deverão conter identificação e numeração, data de promulgação, determinação expressa de seu conteúdo, data de entrada em vigor e registro no repositório oficial.
 
