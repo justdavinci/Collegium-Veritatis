@@ -2,7 +2,7 @@
 
 *Amicitia in studio veritatis.*
 
-> **Minuta para aprovação institucional — 28 de dezembro de 2026.** A publicação desta minuta não equivale à sua entrada em vigor. Os procedimentos operacionais constam do [PROCEDIMENTOS.md](PROCEDIMENTOS.md).
+> **Versão aprovada em 30 de dezembro de 2026.** A entrada em vigor permanece condicionada à formalização dos atos iniciais previstos nos arts. 94.º e 95.º. Consulte o [Registro de Aprovação e Implantação](APROVACAO_E_IMPLANTACAO.md). Os procedimentos operacionais constam do [PROCEDIMENTOS.md](PROCEDIMENTOS.md).
 
 ## TÍTULO I — Da instituição
 

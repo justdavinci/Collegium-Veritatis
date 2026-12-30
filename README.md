@@ -57,11 +57,14 @@ Nele serão reunidos:
 
 ## Documentos institucionais
 
-- [Estatuto — minuta para aprovação](ESTATUTO.md)
-- [Manual de Procedimentos Institucionais — minuta complementar](PROCEDIMENTOS.md)
+- [Estatuto — versão aprovada](ESTATUTO.md)
+- [Registro de Aprovação e Implantação](APROVACAO_E_IMPLANTACAO.md)
+- [Manual de Procedimentos Institucionais](PROCEDIMENTOS.md)
+- [Hierarquia institucional](HIERARQUIA.md)
+- [Histórico de nomeações e exonerações](HISTORICO_NOMEACOES.md)
 - [Registro de Atualizações Institucionais](ATUALIZACOES.md)
 
-As minutas não alteram a organização vigente antes da aprovação e formalização previstas no Estatuto.
+O Estatuto foi aprovado em 30 de dezembro de 2026. Sua entrada em vigor permanece condicionada à formalização dos atos iniciais previstos nos arts. 94.º e 95.º. A aprovação não torna imutáveis as disposições estatutárias alteráveis.
 
 ## Princípios
 
@@ -81,7 +84,7 @@ organização dos materiais.
 
 ## Organização do Collegium
 
-O quadro abaixo registra a organização anterior à aprovação do novo Estatuto.
+O quadro abaixo é um registro histórico da organização anterior à aprovação do Estatuto. Para a composição atual dos cargos, consulte a [hierarquia institucional](HIERARQUIA.md).
 
 ### Fundadores
 

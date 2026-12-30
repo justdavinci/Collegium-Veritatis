@@ -2,6 +2,16 @@
 
 Este documento registra as principais alterações, iniciativas e projetos do Collegium Veritatis, em ordem cronológica decrescente.
 
+## 30 de dezembro de 2026
+
+### Aprovação do Estatuto e atualização dos procedimentos de nomeação
+
+O Monarca Luan I aprovou a versão estatutária em 30 de dezembro de 2026, com publicação do texto aprovado no repositório oficial. A entrada em vigor permanece condicionada à formalização dos atos iniciais previstos nos arts. 94.º e 95.º, nos termos do [Registro de Aprovação e Implantação](APROVACAO_E_IMPLANTACAO.md).
+
+O [Manual de Procedimentos](PROCEDIMENTOS.md) recebeu a seção 3.1, dedicada ao convite, à aceitação expressa, ao registro da nomeação, à vigência e à renovação de cargos. A nomeação ordinária prescinde de Decreto Régio individual, sem prejuízo dos procedimentos estatutários específicos.
+
+A adaptação do Praeco e de seus registros automatizados será realizada posteriormente. As disposições estatutárias alteráveis permanecem sujeitas ao procedimento dos arts. 91.º e 92.º.
+
 ## 29 de dezembro de 2026
 
 ### Incorporação de São Tomás de Aquino ao Acervo de Personalidades

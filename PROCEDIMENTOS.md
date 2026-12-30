@@ -1,8 +1,8 @@
 # Manual de Procedimentos Institucionais
 
-*Collegium Veritatis — minuta complementar ao Estatuto.*
+*Collegium Veritatis — manual complementar ao Estatuto.*
 
-> **Situação:** documento operacional proposto em 28 de dezembro de 2026. Sua aplicação pressupõe a entrada em vigor do [Estatuto](ESTATUTO.md). Nenhum procedimento deste manual pode alterar as competências, garantias, prazos ou quóruns estatutários. Os prazos operacionais recomendados, quando expressamente indicados como tais, não substituem prazos obrigatórios.
+> **Situação:** documento operacional atualizado em 30 de dezembro de 2026. Sua aplicação pressupõe a entrada em vigor do [Estatuto aprovado](ESTATUTO.md), conforme o [Registro de Aprovação e Implantação](APROVACAO_E_IMPLANTACAO.md). Nenhum procedimento deste manual pode alterar as competências, garantias, prazos ou quóruns estatutários. Os prazos operacionais recomendados, quando expressamente indicados como tais, não substituem prazos obrigatórios.
 
 ## Sumário
 
@@ -327,7 +327,7 @@ A transição deverá ocorrer pelos meios legítimos de cada serviço. O apoio t
 
 ### 12.1. Entrada em vigor
 
-1. Submeter a minuta do Estatuto e deste Manual à aprovação institucional. Não interpretar a simples existência dos arquivos no GitHub como aprovação.
+1. Submeter o texto do Estatuto e deste Manual à apreciação institucional e registrar expressamente as respectivas aprovações. Não interpretar a simples existência dos arquivos no GitHub como aprovação.
 2. Registrar a aprovação, sua data e o texto efetivamente aprovado.
 3. Formalizar o primeiro Monarca, os órgãos institucionais, a lista inicial de eleitores, a aceitação dos Custódios e o Plano de Continuidade Digital.
 4. Publicar a versão aprovada e seus atos iniciais no repositório oficial, com comunicação aos membros.
