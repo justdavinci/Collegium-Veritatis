@@ -10,3 +10,4 @@ Registro dos atos de nomeação, formalização, renovação e exoneração efet
 | 28/12/2026 16:30 -03:00 | Nomeação | Conselho Editorial | Davi H.C. | Luan I | — | — |
 | 28/12/2026 16:30 -03:00 | Nomeação | Conselho Editorial | M V | Luan I | — | — |
 | 28/12/2026 16:47 -03:00 | Nomeação | Administração | M. I. JR | Luan I | — | — |
+| 30/12/2026 14:10 -03:00 | Nomeação | Organizador | Letícia Mendes | Luan I | 30/12/2026 | 30/03/2027 |

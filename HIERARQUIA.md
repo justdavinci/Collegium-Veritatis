@@ -21,5 +21,5 @@
 
 ## Organizadores
 
-Não designado.
+- Letícia Mendes — vigência até 30/03/2027
 
