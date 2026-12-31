@@ -4,6 +4,24 @@ Este documento registra as principais alterações, iniciativas e projetos do Co
 
 ## 30 de dezembro de 2026
 
+### Ampliação do Acervo de Personalidades
+
+Foram incorporados ao acervo de Personalidades do **Collegium Veritatis** os perfis de três grandes representantes da tradição intelectual:
+
+- **Santo Agostinho de Hipona** — sua trajetória, pensamento filosófico e teológico, doutrina da graça, obras e legado para a tradição cristã.
+- **Aristóteles** — sua vida e suas contribuições à lógica, à metafísica, à ética, à política, à retórica, à poética e ao estudo da natureza.
+- **Hugo de São Vítor** — seu pensamento pedagógico e espiritual, com especial atenção ao *Didascalicon*, à ordenação das artes liberais, ao método de leitura, à memória e à disciplina intelectual.
+
+Cada perfil contempla a biografia, o contexto histórico, a exposição do pensamento, as obras fundamentais, o legado intelectual e um itinerário de leitura, acompanhados de referências bibliográficas para aprofundamento.
+
+A incorporação de Hugo de São Vítor é particularmente significativa para a nossa comunidade, dada a afinidade de seu pensamento com os nossos propósitos de formação intelectual.
+
+Que aprendamos com esses grandes mestres a buscar a verdade com perseverança e humildade.
+
+Com todo amor do mundo, Luan I.
+
+*Veritatis amore.*
+
 ### Formalização das nomeações e integração do cargo de Organizador
 
 Foi incorporado ao Praeco o cargo de Organizador, com registro das nomeações, exonerações e renovações na governança institucional e na hierarquia pública.
