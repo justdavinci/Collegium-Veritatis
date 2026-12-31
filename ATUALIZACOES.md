@@ -4,6 +4,23 @@ Este documento registra as principais alterações, iniciativas e projetos do Co
 
 ## 30 de dezembro de 2026
 
+### Incorporação de Boécio, Quintiliano, C. S. Lewis e J. R. R. Tolkien ao Acervo de Personalidades
+
+O acervo de Personalidades do **Collegium Veritatis** foi ampliado com a incorporação de quatro novos estudos:
+
+- **Boécio** — a transmissão da lógica antiga ao Ocidente medieval, suas contribuições filosóficas e a reflexão acerca da felicidade, da providência e da liberdade humana.
+- **Quintiliano** — a formação do orador, os fundamentos da retórica, a educação moral e os princípios pedagógicos expostos na *Institutio Oratoria*.
+- **C. S. Lewis** — sua trajetória intelectual, a apologética cristã, a filosofia da educação, a crítica literária e a relação entre razão, imaginação e fé.
+- **J. R. R. Tolkien** — sua formação católica, os estudos filológicos e medievais, a teoria da subcriação e os fundamentos de sua produção literária.
+
+Cada perfil é acompanhado de sua biografia, contexto histórico, exposição do pensamento, apresentação das obras fundamentais, legado intelectual e referências bibliográficas.
+
+Com essas incorporações, o acervo passa a reunir **dez personalidades**. Recomendo, especialmente, a leitura das biografias de Lewis e Tolkien em conjunto: sua amizade e as atividades do círculo dos Inklings oferecem um belo testemunho da importância da convivência e da colaboração na vida intelectual.
+
+Com todo amor do mundo, Luan I.
+
+*Veritatis amore.*
+
 ### Ampliação do Acervo de Personalidades
 
 Foram incorporados ao acervo de Personalidades do **Collegium Veritatis** os perfis de três grandes representantes da tradição intelectual:
